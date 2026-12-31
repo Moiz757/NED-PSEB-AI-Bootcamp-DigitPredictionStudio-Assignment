@@ -1,0 +1,89 @@
+{
+  "clean": {
+    "correct": 26,
+    "total": 30,
+    "mistakes": [
+      "6->5",
+      "7->3",
+      "7->3",
+      "1->2"
+    ],
+    "mistakes_scored_70_percent_or_more": 3
+  },
+  "small and off-centre": {
+    "correct": 26,
+    "total": 30,
+    "mistakes": [
+      "7->3",
+      "6->5",
+      "7->3",
+      "1->2"
+    ],
+    "mistakes_scored_70_percent_or_more": 3
+  },
+  "white on black": {
+    "correct": 26,
+    "total": 30,
+    "mistakes": [
+      "6->5",
+      "7->3",
+      "7->3",
+      "1->2"
+    ],
+    "mistakes_scored_70_percent_or_more": 3
+  },
+  "rotated 15 degrees": {
+    "correct": 21,
+    "total": 30,
+    "mistakes": [
+      "1->3",
+      "7->3",
+      "8->9",
+      "1->3",
+      "7->3",
+      "8->9",
+      "1->2",
+      "7->3",
+      "8->9"
+    ],
+    "mistakes_scored_70_percent_or_more": 9
+  },
+  "rotated 45 degrees": {
+    "correct": 10,
+    "total": 30,
+    "mistakes": [
+      "1->3",
+      "2->3",
+      "3->9",
+      "4->5",
+      "5->9",
+      "7->3",
+      "8->0",
+      "1->3",
+      "2->3",
+      "3->9",
+      "4->5",
+      "5->9",
+      "7->3",
+      "8->3",
+      "9->7",
+      "1->5",
+      "2->4",
+      "3->9",
+      "7->1",
+      "8->0"
+    ],
+    "mistakes_scored_70_percent_or_more": 12
+  },
+  "stray speck in corner": {
+    "correct": 26,
+    "total": 30,
+    "mistakes": [
+      "6->5",
+      "7->3",
+      "7->3",
+      "1->2"
+    ],
+    "mistakes_scored_70_percent_or_more": 3
+  }
+}

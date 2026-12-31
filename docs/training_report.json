@@ -1,0 +1,162 @@
+{
+  "selected": "wide_augmented",
+  "selection_rule": "lowest validation loss",
+  "split_sizes": {
+    "train": 1257,
+    "val": 270
+  },
+  "baselines": {
+    "majority_class": {
+      "val_accuracy": 0.1,
+      "val_macro_f1": 0.01818181818181818
+    },
+    "logistic_regression": {
+      "val_accuracy": 0.9555555555555556,
+      "val_macro_f1": 0.9557486817864176
+    }
+  },
+  "candidates": {
+    "small": {
+      "config": {
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "max_epochs": 150,
+        "patience": 20,
+        "seed": 42,
+        "hidden_sizes": [
+          64
+        ],
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "augment": false,
+        "name": "small",
+        "device": "cpu"
+      },
+      "epochs_run": 126,
+      "best": {
+        "epoch": 106,
+        "train": {
+          "loss": 0.012306028045713902,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        "val": {
+          "loss": 0.10832680016756058,
+          "accuracy": 0.9666666666666667,
+          "macro_f1": 0.9665917031954768
+        }
+      }
+    },
+    "wide": {
+      "config": {
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "max_epochs": 150,
+        "patience": 20,
+        "seed": 42,
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.0,
+        "weight_decay": 0.0,
+        "augment": false,
+        "name": "wide",
+        "device": "cpu"
+      },
+      "epochs_run": 65,
+      "best": {
+        "epoch": 45,
+        "train": {
+          "loss": 0.006943163461983204,
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        },
+        "val": {
+          "loss": 0.11510588973760605,
+          "accuracy": 0.9703703703703703,
+          "macro_f1": 0.9703690998030622
+        }
+      }
+    },
+    "wide_regularized": {
+      "config": {
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "max_epochs": 150,
+        "patience": 20,
+        "seed": 42,
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "weight_decay": 0.01,
+        "augment": false,
+        "name": "wide_regularized",
+        "device": "cpu"
+      },
+      "epochs_run": 62,
+      "best": {
+        "epoch": 42,
+        "train": {
+          "loss": 0.01330017764121294,
+          "accuracy": 0.9992044550517104,
+          "macro_f1": 0.9992124885671323
+        },
+        "val": {
+          "loss": 0.09684695303440094,
+          "accuracy": 0.9703703703703703,
+          "macro_f1": 0.9702954068991806
+        }
+      }
+    },
+    "wide_augmented": {
+      "config": {
+        "optimizer": "AdamW",
+        "loss": "CrossEntropyLoss",
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "max_epochs": 150,
+        "patience": 20,
+        "seed": 42,
+        "hidden_sizes": [
+          128,
+          64
+        ],
+        "dropout": 0.2,
+        "weight_decay": 0.01,
+        "augment": true,
+        "name": "wide_augmented",
+        "device": "cpu"
+      },
+      "epochs_run": 149,
+      "best": {
+        "epoch": 129,
+        "train": {
+          "loss": 0.0060959793627262115,
+          "accuracy": 0.9992044550517104,
+          "macro_f1": 0.9992156862745099
+        },
+        "val": {
+          "loss": 0.02697332575917244,
+          "accuracy": 0.9851851851851852,
+          "macro_f1": 0.9850428816466554
+        }
+      }
+    }
+  },
+  "training_seconds": 44.1,
+  "versions": {
+    "python": "3.12.10",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.6.0",
+    "scikit_learn": "1.10.0"
+  }
+}
