@@ -1,0 +1,18 @@
+# Tested with Python 3.12.10 on Windows 11 (CPU)
+torch==2.16.0
+numpy==2.6.0
+scikit-learn==1.10.0
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+pillow==13.0.0
+streamlit==1.69.0
+
+# Optional API
+fastapi==0.170.8
+uvicorn==0.58.0
+python-multipart==0.0.37
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0
